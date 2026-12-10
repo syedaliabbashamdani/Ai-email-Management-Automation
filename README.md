@@ -252,6 +252,15 @@ Are you looking to automate your business email management?
 
 ---
 
+**Developer:** Syed Ali Abbas  
+**GitHub:** https://github.com/syedaliabbashamdani
+
+**NOTION:** https://respected-paw-748.notion.site/Syed-Ali-Abbas-AI-Automation-Portfolio-412478c5700780749616f76836cb155c?pvs=149
+
+**Contact:** itsmesyedali3@gmail.com
+
+---
+
 ⭐ Thank you for visiting my project!
 
 ---
